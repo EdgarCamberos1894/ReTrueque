@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://retrueque.cambers.lat"><strong>Demo</strong></a>
+  <a href="https://retrueque.cambers.cv"><strong>Demo</strong></a>
   ·
-  <a href="https://api.retrueque.cambers.lat/swagger-ui/index.html"><strong>Swagger</strong></a>
+  <a href="https://api.retrueque.cambers.cv/swagger-ui/index.html"><strong>Swagger</strong></a>
   ·
-  <a href="https://cambers.lat"><strong>Portafolio</strong></a>
+  <a href="https://cambers.cv"><strong>Portafolio</strong></a>
   ·
   <a href="https://github.com/No-Country-simulation/s17-11-n-java-next"><strong>Proyecto original</strong></a>
 </p>
@@ -120,9 +120,9 @@ Puedes comenzar explorando la aplicación con John y después entrar con Jane pa
 
 ### Accesos rápidos
 
-- Aplicación: https://retrueque.cambers.lat
-- Swagger UI: https://api.retrueque.cambers.lat/swagger-ui/index.html
-- Portafolio: https://cambers.lat
+- Aplicación: https://retrueque.cambers.cv
+- Swagger UI: https://api.retrueque.cambers.cv/swagger-ui/index.html
+- Portafolio: https://cambers.cv
 
 ## Decisiones técnicas
 
